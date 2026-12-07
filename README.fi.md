@@ -183,20 +183,28 @@ Ei dokumentointia, ei vastuuhenkilöä, ei tarkistuksia.
 
 ---
 
-## **8. SOC- ja Blue Team -opit**
+## 8. SOC- ja Blue Team -opit
 
-### **Microsoft Sentinel olisi voinut havaita:**
-- Suuret tietomäärien exfiltraatiot  
-- Poikkeavat SQL-kyselyrakenteet  
-- Kirjautumiset epätavallisista sijainneista  
-- Pysyvyys- ja lateraaliliikkeen merkit  
+### Mahdollisia tunnistuskohteita Microsoft Sentinelillä
 
-### **Defender XDR olisi nostanut esiin:**
-- Salasanattomat ylläpitotilit  
-- Epäilyttävät prosessit ja takaportit  
-- Ristiinkorrelaatiot identiteetti-, verkko- ja päätelaitesignaaleista  
+Sopivien lokilähteiden ja tunnistussääntöjen avulla valvonta voisi auttaa tunnistamaan:
 
-> **Keskeinen oppi:** Suurin osa vakavista tietomurroista olisi estettävissä peruskontrolleilla: turvallinen konfiguraatio, toimiva IAM, valvonta ja selkeä governance.
+- Poikkeuksellisen suuret ulospäin suuntautuvat tiedonsiirrot
+- Epätavallisen tietokannan käytön tai poikkeavat kyselyt, jos tietokannan auditointilokeja kerätään
+- Epäilyttävät kirjautumiset, jos tarvittavat tunnistautumislokit ovat saatavilla
+- Merkit hyökkääjän pysyvän pääsyn ylläpitämisestä tai sivuttaisliikkeestä, jos tarvittavia päätelaite- ja verkkotietoja kerätään
+
+### Mahdollisia tunnistuskohteita Microsoft Defender XDR:llä
+
+Käyttöön otetuista Defender-tuotteista ja saatavilla olevista valvontatiedoista riippuen mahdollisuuksia ovat:
+
+- Epäilyttävien prosessien tai pysyvän pääsyn ylläpitämiseen käytettyjen mekanismien tunnistaminen Defender for Endpointin valvomilla, tuetuilla päätelaitteilla
+- Epäilyttävän identiteetteihin liittyvän toiminnan tunnistaminen integroitujen identiteettisuojausominaisuuksien avulla
+- Toisiinsa liittyvien hälytysten yhdistäminen integroiduista tietoturvatuotteista tutkinnan tueksi
+
+Nämä ovat mahdollisia tunnistuskohteita, eivät Vastaamon tapauksesta varmennettuja havaintoja. Havaitseminen riippuisi tuotteiden kattavuudesta, lokituksesta, asetuksista ja tunnistussäännöistä. Pelkkä tietoturvatuotteen käyttöönotto ei takaa havaitsemista.
+
+> **Keskeinen oppi:** Turvalliset asetukset, vahva pääsynhallinta, tarkoituksenmukainen lokitus ja selkeä tietoturvapoikkeamien käsittelyprosessi luovat perustan tehokkaalle tietoturvavalvonnalle.
 
 ---
 
