@@ -218,16 +218,24 @@ Nämä ovat mahdollisia tunnistuskohteita, eivät Vastaamon tapauksesta varmenne
 
 ---
 
-## **10. Ajankohtaista (2025–2026)**
+## 10. Ajankohtaista (2025–2026)
 
-### 🔎 Keskeiset uudet käänteet
+### Keskeiset uudet käänteet
 
-- Helsingin hovioikeus tuomitsi Aleksanteri Kivimäen 6 vuoden ja 11 kuukauden vankeuteen Vastaamon tietomurrosta ja kiristyksistä. Tuomio ei ole lainvoimainen ja valituslupa korkeimpaan oikeuteen on mahdollinen.
-- Hovioikeus piti lähtökohtaisesti oikeudenmukaisena rangaistuksena enimmäisrangaistusta (7 vuotta), mutta lievensi rangaistusta sovintosopimusten vuoksi.
-- Sovintosopimuksia on hovioikeuden mukaan tehty tai tekemässä noin 6 000 uhrin kanssa. Lisäksi käräjäoikeuteen on saapunut noin 2 000 korvausvaatimusta.
-- Kivimäki vapautui syyskuussa 2025 tutkintavankeudesta odottamaan hovioikeuden tuomiota vapaalle jalalle.
+- **Syyskuu 2025:** Kivimäki vapautettiin tutkintavankeudesta odottamaan hovioikeuden ratkaisua.
+- **26.2.2026:** Helsingin hovioikeus tuomitsi Kivimäen 6 vuoden ja 11 kuukauden vankeuteen Vastaamon tietomurtoon liittyvistä rikoksista. Hovioikeus piti lähtökohtaisesti oikeudenmukaisena rangaistuksena seitsemää vuotta, mutta lievensi rangaistusta sovintosopimusten vuoksi.
+- **Vuosi 2026:** Kivimäki ei palannut suorittamaan jäljellä olevaa vankeusrangaistustaan, ja hänet etsintäkuulutettiin.
+- **13.7.2026:** Korkein oikeus hylkäsi Kivimäen valituslupahakemuksen. Hovioikeuden tuomio tuli lainvoimaiseksi.
+- **9.11.2026:** Kivimäestä annettu eurooppalainen pidätysmääräys pantiin täytäntöön Barcelonassa.
+- **Joulukuu 2026:** Yle uutisoi, että Kivimäki oli luovutettu Espanjasta Suomeen. Luovutus tapahtui pidätysmääräyksen täytäntöönpanon jälkeen.
 
-_Lähde: Yle 26.2.2026, https://yle.fi/a/74-20211792. Päivitetty: 26.2.2026_
+### Lähteet
+
+- [Yle 26.2.2026: Hovioikeuden tuomio](https://yle.fi/a/74-20211792)
+- [Korkein oikeus 13.7.2026: Valituslupahakemus hylättiin](https://www.korkeinoikeus.fi/ajankohtaista/tiedote-ja-uutisarkisto/korkein-oikeus-hylkasi-valituslupahakemuksen-vastaamon-tietomurtoa-ja-sita-seuranneita-kiristysrikoksia-koskeneessa-asiassa/)
+- [Yle: Kivimäki on luovutettu Suomeen](https://yle.fi/uutiset/lyhyesti/74-20260369)
+
+Päivitetty: 7.12.2026
 
 ---
 
