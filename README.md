@@ -195,20 +195,28 @@ No documentation, no ownership, no review process.
 
 ---
 
-## **8. SOC & Blue Team Lessons Learned**
+## 8. SOC & Blue Team Lessons Learned
 
-### **Microsoft Sentinel would have detected:**
-- Large-scale outbound data exfiltration  
-- Anomalous SQL query patterns  
-- Logins from unusual geographic locations  
-- Persistence or lateral movement activity  
+### Potential detection opportunities with Microsoft Sentinel
 
-### **Defender XDR would have surfaced:**
-- Passwordless admin accounts  
-- Suspicious backdoor processes  
-- Multi-signal correlation across identity, network, and endpoint  
+With suitable log sources and detection rules, monitoring could help identify:
 
-> **Key lesson:** Most catastrophic breaches are preventable with basic security hygiene: secure configuration, IAM discipline, monitoring, and governance.
+- Unusually large outbound data transfers
+- Unusual database access or query patterns, if database audit logs are collected
+- Suspicious sign-ins, if relevant authentication logs are available
+- Signs of persistence or lateral movement, if relevant endpoint and network telemetry is available
+
+### Potential detection opportunities with Microsoft Defender XDR
+
+Depending on the deployed Defender products and available telemetry, potential opportunities include:
+
+- Detecting suspicious processes or persistence mechanisms on supported endpoints monitored by Defender for Endpoint
+- Identifying suspicious identity activity through integrated identity protection capabilities
+- Correlating related alerts across integrated security products to support investigation
+
+These are potential detection opportunities, not verified findings from the Vastaamo incident. Detection would depend on product coverage, logging, configuration, and detection rules. Deploying a security product alone does not guarantee detection.
+
+> **Key lesson:** Secure configuration, strong access controls, appropriate logging, and a clear incident response process provide the foundation for effective security monitoring.
 
 ---
 
