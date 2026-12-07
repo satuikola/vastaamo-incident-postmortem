@@ -230,17 +230,25 @@ These are potential detection opportunities, not verified findings from the Vast
 
 ---
 
-## 10. Current status (2025-2026)
+## 10. Current Status (2025–2026)
 
-### Key recent developments
+### Key Recent Developments
 
-- Helsinki Court of Appeal sentenced Aleksanteri Kivimäki to 6 years and 11 months of imprisonment for the Vastaamo data breach and extortion. The judgment is not legally final, and leave to appeal to the Supreme Court may be sought.
-- The Court of Appeal considered the statutory maximum (7 years) as the baseline, but reduced the sentence due to settlement agreements.
-- According to the Court of Appeal, settlement agreements have been made or are being made with around 6,000 victims. In addition, around 2,000 compensation claims have been filed with the district court.
-- Kivimäki was released from pre-trial detention in September 2025 to await the Court of Appeal judgment.
+- **September 2025:** Kivimäki was released from pre-trial detention pending the Court of Appeal's judgment.
+- **26 February 2026:** The Helsinki Court of Appeal sentenced Kivimäki to 6 years and 11 months in prison for offences related to the Vastaamo breach. The court considered seven years an appropriate starting point but reduced the sentence because of settlement agreements.
+- **2026:** Kivimäki failed to return to serve the remainder of his prison sentence and was placed on a wanted list.
+- **13 July 2026:** The Supreme Court refused Kivimäki leave to appeal. The Court of Appeal's judgment became final.
+- **9 November 2026:** A European Arrest Warrant for Kivimäki was executed in Barcelona.
+- **December 2026:** Yle reported that Kivimäki had been surrendered to Finland from Spain following the execution of the European Arrest Warrant.
 
-Source: Yle 26 Feb 2026 (Court of Appeal judgment), [yle.fi/a/74-20211792](https://yle.fi/a/74-20211792);  
-Yle 18 Dec 2025 (former CEO charge overturned), [yle.fi/a/74-20200364](https://yle.fi/a/74-20200364). Updated: 26 Feb 2026
+### Sources
+
+- [Yle, 26 February 2026: Court of Appeal judgment](https://yle.fi/a/74-20211792)
+- [Supreme Court of Finland, 13 July 2026: Application for leave to appeal refused](https://www.korkeinoikeus.fi/ajankohtaista/tiedote-ja-uutisarkisto/korkein-oikeus-hylkasi-valituslupahakemuksen-vastaamon-tietomurtoa-ja-sita-seuranneita-kiristysrikoksia-koskeneessa-asiassa/)
+- [Yle: Kivimäki surrendered to Finland](https://yle.fi/uutiset/lyhyesti/74-20260369)
+- [Yle, 18 December 2025: Former CEO's conviction overturned](https://yle.fi/a/74-20200364) (background source)
+
+Updated: 7 December 2026
 
 ## **11. Contact**
 
