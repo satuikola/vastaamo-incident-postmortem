@@ -234,6 +234,7 @@ Nämä ovat mahdollisia tunnistuskohteita, eivät Vastaamon tapauksesta varmenne
 - [Yle 26.2.2026: Hovioikeuden tuomio](https://yle.fi/a/74-20211792)
 - [Korkein oikeus 13.7.2026: Valituslupahakemus hylättiin](https://www.korkeinoikeus.fi/ajankohtaista/tiedote-ja-uutisarkisto/korkein-oikeus-hylkasi-valituslupahakemuksen-vastaamon-tietomurtoa-ja-sita-seuranneita-kiristysrikoksia-koskeneessa-asiassa/)
 - [Yle: Kivimäki on luovutettu Suomeen](https://yle.fi/uutiset/lyhyesti/74-20260369)
+- [Yle 18.12.2025: Entisen toimitusjohtajan tuomio kumottiin](https://yle.fi/a/74-20200364) (taustalähde)
 
 Päivitetty: 7.12.2026
 
